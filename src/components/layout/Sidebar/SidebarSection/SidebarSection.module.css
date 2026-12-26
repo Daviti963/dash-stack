@@ -1,0 +1,20 @@
+.section {
+  display: flex;
+  flex-direction: column;
+  padding-block: 16px;
+  border-bottom: 1px solid var(--border-bg);
+}
+
+.section:last-child {
+  border-bottom: none;
+}
+
+.section p {
+  padding-left: 40px;
+  margin-bottom: 16px;
+  font-size: var(--fs-text-12);
+  font-weight: var(--fw-bold);
+  letter-spacing:  0.257px;
+  color: var(--color-dark);
+  opacity: 0.6;
+}

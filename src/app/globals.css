@@ -6,8 +6,12 @@
   --foreground: #1b2431;
 
   --bg-light: #fff;
-  --bg-blue: #3749a6;
+  --bg-blue: #4880ff;
   --bg-dark: #273142;
+
+  /* Border BG */
+
+  --border-bg: #e0e0e0;
 
   /* Colors */
 
@@ -38,6 +42,7 @@
   --fs-h2: 18px;
   --fs-h3: 16px;
 
+  --fs-text-12: 12px;
   --fs-text-13: 13px;
   --fs-text-14: 14px;
   --fs-text-16: 16px;
@@ -99,21 +104,6 @@ body {
   background: var(--background);
   color: var(--color-dark);
   font-family: var(--font-main);
-  font-weight: var(--fw-semibold);
+  font-weight: var(--fw-regular);
   min-height: 100dvh;
-}
-
-/* Contianer */
-
-.container {
-  width: 100%;
-  max-width: 1198px;
-  padding-inline: 30px;
-  margin-inline: auto;
-}
-
-@media (max-width: 768px) {
-  .container {
-    padding-inline: 16px;
-  }
 }
