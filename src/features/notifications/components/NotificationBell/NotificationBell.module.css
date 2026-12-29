@@ -1,0 +1,28 @@
+.button {
+  position: relative;
+  display: flex;
+  padding: 0;
+  background-color: transparent;
+}
+
+.button:focus-visible {
+  outline: 2px solid var(--bg-blue);
+  outline-offset: 4px;
+  border-radius: 4px;
+}
+
+.button span {
+  position: absolute;
+  top: -4px;
+  right: -6px;
+  min-width: 16px;
+  height: 16px;
+  padding-inline: 4px;
+  border-radius: 999px;
+  background-color: #f93c65;
+  font-size: var(--fs-text-12);
+  font-weight: var(--fw-bold);
+  line-height: 16px;
+  text-align: center;
+  color: var(--color-light);
+}

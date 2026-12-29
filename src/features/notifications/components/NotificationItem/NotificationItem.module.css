@@ -1,0 +1,63 @@
+.item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 20px;
+  transition: background-color 0.2s;
+}
+
+a.item:hover {
+  background-color: var(--background);
+}
+
+.icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  flex-shrink: 0;
+  border-radius: 50%;
+}
+
+.icon img {
+  width: auto;
+  height: 14px;
+}
+
+.settings {
+  background: linear-gradient(180deg, #4e96ff 0%, #80c9fc 100%);
+}
+
+.event {
+  background: linear-gradient(180deg, #f97fd9 0%, #ffc1e6 100%);
+}
+
+.profile {
+  background: linear-gradient(180deg, #9e8fff 0%, #ebcbff 100%);
+}
+
+.error {
+  background: linear-gradient(180deg, #ff8f8f 0%, #ffc1c1 100%);
+}
+
+.text {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+}
+
+.title {
+  font-size: var(--fs-text-14);
+  font-weight: var(--fw-semibold);
+  color: #404040;
+}
+
+.description {
+  font-size: var(--fs-text-12);
+  color: #9b9b9b;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
