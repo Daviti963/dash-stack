@@ -1,0 +1,61 @@
+.trigger {
+  display: flex;
+  align-items: center;
+  padding: 0;
+  background-color: transparent;
+  font-family: inherit;
+  text-align: left;
+}
+
+.trigger:focus-visible {
+  outline: 2px solid var(--bg-blue);
+  outline-offset: 4px;
+  border-radius: 6px;
+}
+
+.avatar {
+  width: 44px;
+  height: 44px;
+  flex-shrink: 0;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.info {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  margin-left: 20px;
+}
+
+.name {
+  font-size: var(--fs-text-14);
+  font-weight: var(--fw-bold);
+  color: #404040;
+}
+
+.role {
+  font-size: var(--fs-text-12);
+  font-weight: var(--fw-semibold);
+  color: #565656;
+}
+
+.chevron {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 18px;
+  height: 18px;
+  margin-left: 26px;
+  flex-shrink: 0;
+  border: 1px solid #b1b1b1;
+  border-radius: 50%;
+}
+
+.chevron svg {
+  transition: transform 0.2s;
+}
+
+.chevronOpen svg {
+  transform: rotate(180deg);
+}
