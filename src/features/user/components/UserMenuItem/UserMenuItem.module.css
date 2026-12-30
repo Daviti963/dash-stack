@@ -1,0 +1,28 @@
+.item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-height: 45px;
+  padding-inline: 20px;
+  font-size: var(--fs-text-14);
+  font-weight: var(--fw-semibold);
+  color: #404040;
+  transition: background-color 0.2s;
+}
+
+.item:hover {
+  background-color: var(--background);
+}
+
+.icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 18px;
+  flex-shrink: 0;
+}
+
+.icon img {
+  width: auto;
+  height: auto;
+}

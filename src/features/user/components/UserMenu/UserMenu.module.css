@@ -1,0 +1,52 @@
+.wrapper {
+  position: relative;
+}
+
+.dropdown {
+  position: absolute;
+  top: calc(100% + 6px);
+  right: -10px;
+  z-index: 10;
+  width: 208px;
+  overflow: hidden;
+  border-radius: 14px;
+  background-color: var(--bg-light);
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+}
+
+.list > li + li {
+  border-top: 1px solid var(--border-bg);
+}
+
+.logout > button {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  min-height: 45px;
+  padding-inline: 20px;
+  background-color: transparent;
+  font-family: inherit;
+  font-size: var(--fs-text-14);
+  font-weight: var(--fw-semibold);
+  color: #404040;
+  text-align: left;
+  transition: background-color 0.2s;
+}
+
+.logout > button:hover {
+  background-color: var(--background);
+}
+
+.logout > button:focus-visible {
+  outline: 2px solid var(--bg-blue);
+  outline-offset: -2px;
+}
+
+.logoutIcon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 18px;
+  flex-shrink: 0;
+}

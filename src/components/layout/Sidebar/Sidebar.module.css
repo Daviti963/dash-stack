@@ -14,7 +14,7 @@
   padding-bottom: 16px;
 }
 
-.logout {
+.logoutForm > button {
   display: flex;
   align-items: center;
   width: calc(100% - 48px);
@@ -31,7 +31,7 @@
   text-align: left;
 }
 
-.logout:focus-visible {
+.logoutForm > button:focus-visible {
   outline: 2px solid var(--bg-blue);
   outline-offset: 2px;
 }

@@ -1,8 +1,7 @@
 import styles from "./Sidebar.module.css";
 import { NAV_SECTIONS } from "@/src/constants/navigation";
 import SidebarSection from "./SidebarSection/SidebarSection";
-import { logout } from "@/src/features/auth/actions/logout";
-
+import LogoutButton from "@/src/features/auth/components/LogoutButton/LogoutButton";
 export default function Sidebar() {
   return (
     <aside className={styles.aside}>
@@ -14,11 +13,7 @@ export default function Sidebar() {
           />
         ))}
       </nav>
-      <form action={logout} className={styles.logoutForm}>
-        <button type="submit" className={styles.logout}>
-          Logout
-        </button>
-      </form>
+        <LogoutButton className={styles.logoutForm}/>
     </aside>
   );
 }

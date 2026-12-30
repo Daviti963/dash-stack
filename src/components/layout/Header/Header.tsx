@@ -4,6 +4,8 @@ import Logo from "../../ui/Logo/Logo";
 import SearchInput from "../../ui/SearchInput/SearchInput";
 import NotificationMenu from "@/src/features/notifications/components/NotificationMenu/NotificationMenu";
 import { NOTIFICATOINS } from "@/src/mocks/notification";
+import { USER_PROFILE } from "@/src/mocks/user";
+import UserMenu from "@/src/features/user/components/UserMenu/UserMenu";
 
 export default function Header() {
   return (
@@ -18,7 +20,7 @@ export default function Header() {
       />
       <div className={styles.actions}>
         <NotificationMenu notifications={NOTIFICATOINS} />
-        {/* აქ დაამატებ User-ს */}
+        <UserMenu user={USER_PROFILE}/>
       </div>
     </header>
   );
